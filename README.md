@@ -92,3 +92,11 @@ Future development could introduce typed employee structures, dynamic vectors, r
 ## Skills Demonstrated
 
 C++ programming, procedural design, array-based data structures, selection sort, searching, data aggregation, file I/O, console interface development, debugging, and input validation.
+
+## Supplementary SQL Implementation
+
+This repository also includes a relational SQL implementation of core employee database operations. It demonstrates how functionality originally implemented through custom C++ algorithms can be achieved using relational database management techniques.
+
+The SQL implementation covers CRUD operations, aggregate functions, conditional expressions, data grouping, sorting, and window functions.
+
+The C++ and SQL implementations are independent, allowing for a comparison between manual data management and relational database operations.
